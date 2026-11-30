@@ -1,0 +1,28 @@
+{
+  "faces": [
+    {
+      "file": "faces/tudoblue4.bin",
+      "name": "blue tudor",
+      "note": "id 1",
+      "kb": 380.1,
+      "screen": "240x240",
+      "preview": "faces/tudoblue4.png"
+    },
+    {
+      "file": "faces/cube.bin",
+      "name": "cube",
+      "note": "id 2",
+      "kb": 377.2,
+      "screen": "240x240",
+      "preview": "faces/cube.png"
+    },
+    {
+      "file": "faces/black_tie.bin",
+      "name": "black tie",
+      "note": "id 3",
+      "kb": 169.2,
+      "screen": "240x240",
+      "preview": "faces/black_tie.png"
+    }
+  ]
+}
